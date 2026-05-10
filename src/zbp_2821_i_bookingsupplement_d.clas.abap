@@ -1,0 +1,5 @@
+CLASS zbp_2821_i_bookingsupplement_d DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF z2821_r_travel_d.
+ENDCLASS.
+
+CLASS zbp_2821_i_bookingsupplement_d IMPLEMENTATION.
+ENDCLASS.
